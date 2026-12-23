@@ -1,0 +1,1 @@
+{"name": "Mixtape TV", "short_name": "Mixtape TV", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1f4fa3", "theme_color": "#1f4fa3", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
